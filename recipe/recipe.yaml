@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: apache-airflow-providers-google
-  version: "23.1.0"
+  version: "23.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_google-${{ version }}.tar.gz
-  sha256: 973f3fa22229af47049270271dbece329c2825b55b8c8ce49bbf7114e9a5d7f9
+  sha256: a9a276423af7848b1bfdf4b4e9bb299f9108c2254de9de4ddaa63861918d0c73
 
 build:
   number: 0
